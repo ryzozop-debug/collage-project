@@ -1,0 +1,5 @@
+{
+  "name": "AttendX - Smart Face Recognition Attendance",
+  "description": "A professional face recognition-based attendance system featuring student registration, real-time recognition, and automated reporting.",
+  "requestFramePermissions": ["camera"]
+}
